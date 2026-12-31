@@ -46,7 +46,7 @@
 		"@fontsource/noto-emoji": "^5.3.2",
 		"@internationalized/date": "^3.12.4",
 		"bits-ui": "^2.19.5",
-		"firebase": "^13.0.0",
+		"firebase": "^13.5.1",
 		"human-id": "^4.1.1",
 		"modern-gif": "^2.0.3"
 	},
